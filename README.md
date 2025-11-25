@@ -1,6 +1,5 @@
 # Crypto MP5 Wireframe
-
-This project is a basic **HTML wireframe** for a cryptocurrency platform called **Crypto MP5**. It demonstrates page layout using only **HTML tables** and **inline CSS styling**, without external CSS or JavaScript files.
+<img width="1920" height="7744" alt="Crypto-MP5-WireFrame-11-25-2025_07_57_AM" src="https://github.com/user-attachments/assets/167dfe84-b3e5-4eea-8785-89eecaec85c4" />
 
 ---
 
